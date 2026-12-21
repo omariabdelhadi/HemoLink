@@ -1,0 +1,8 @@
+{
+  "name": "hemolink-demo",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Prototype de coordination des stocks sanguins",
+  "scripts": {"start":"node server.js","test":"node --test test/*.test.js"},
+  "engines": {"node": ">=20"}
+}
