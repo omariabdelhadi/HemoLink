@@ -1,6 +1,6 @@
 # HemoLink · Le Waze du sang
 
-**Prototype interactif de coordination transfusionnelle** pour visualiser les stocks, suivre les poches et simuler une demande urgente.
+
 
 ![Illustration de l’interface de coordination](docs/dashboard.svg)
 
